@@ -1,0 +1,678 @@
+{
+ "L_lower": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "left column bottom: screen, knob, electronics, UV module",
+  "volume": 332631.05144024355,
+  "print_size": [
+   142.0,
+   215.0,
+   150.8
+  ],
+  "orient": "upright"
+ },
+ "L_shelf": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "floor of the fan chamber",
+  "volume": 67598.55455693367,
+  "print_size": [
+   136.0,
+   209.0,
+   2.4
+  ],
+  "orient": "upright"
+ },
+ "L_upper": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "fan chamber with the exit grille",
+  "volume": 376530.27116907027,
+  "print_size": [
+   142.0,
+   215.0,
+   185.6
+  ],
+  "orient": "roof_down"
+ },
+ "R_lower": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "tank bay",
+  "volume": 344862.0069455052,
+  "print_size": [
+   199.2,
+   215.0,
+   150.8
+  ],
+  "orient": "upright"
+ },
+ "door": {
+  "kind": "printed",
+  "color": [
+   120,
+   150,
+   140
+  ],
+  "qty": 1,
+  "note": "lift-off tank door (2 pegs + 2 magnets)",
+  "volume": 76987.02849267522,
+  "print_size": [
+   194.2,
+   146.4,
+   16.0
+  ],
+  "orient": "front_down"
+ },
+ "uv_saddle_a": {
+  "kind": "printed",
+  "color": [
+   60,
+   62,
+   66
+  ],
+  "qty": 1,
+  "note": "UV module cradle (for 23 mm modules)",
+  "volume": 2011.3008492743184,
+  "print_size": [
+   28.0,
+   8.0,
+   10.1
+  ],
+  "orient": "upright"
+ },
+ "uv_saddle_b": {
+  "kind": "printed",
+  "color": [
+   60,
+   62,
+   66
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 2011.3008492743188,
+  "print_size": [
+   28.0,
+   8.0,
+   10.1
+  ],
+  "orient": "upright"
+ },
+ "sht_cover": {
+  "kind": "printed",
+  "color": [
+   120,
+   150,
+   140
+  ],
+  "qty": 1,
+  "note": "vent cover for the humidifier's own sensor",
+  "volume": 1489.223558786113,
+  "print_size": [
+   34.0,
+   28.0,
+   2.0
+  ],
+  "orient": "back_down"
+ },
+ "tray_bar_front": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 3932.0000000000064,
+  "print_size": [
+   196.6,
+   4.0,
+   5.0
+  ],
+  "orient": "upright"
+ },
+ "tray_bar_back": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 3932.00000000001,
+  "print_size": [
+   196.6,
+   4.0,
+   5.0
+  ],
+  "orient": "upright"
+ },
+ "R_upper": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "wick bay with intake slots",
+  "volume": 279298.6308397041,
+  "print_size": [
+   199.2,
+   215.0,
+   154.0
+  ],
+  "orient": "upright"
+ },
+ "deck": {
+  "kind": "printed",
+  "color": [
+   120,
+   150,
+   140
+  ],
+  "qty": 1,
+  "note": "deck plate: seals the plenum from the intake side",
+  "volume": 37312.89905864382,
+  "print_size": [
+   199.2,
+   215.0,
+   2.4
+  ],
+  "orient": "upright"
+ },
+ "collar": {
+  "kind": "printed",
+  "color": [
+   120,
+   150,
+   140
+  ],
+  "qty": 1,
+  "note": "wick collar - reprint after measuring the wick",
+  "volume": 31802.30183207658,
+  "print_size": [
+   190.0,
+   190.0,
+   25.4
+  ],
+  "orient": "roof_down"
+ },
+ "R_lid": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 1,
+  "note": "lid over the wick, lifts off",
+  "volume": 166478.90763740544,
+  "print_size": [
+   199.2,
+   215.0,
+   36.6
+  ],
+  "orient": "roof_down"
+ },
+ "knob": {
+  "kind": "printed",
+  "color": [
+   120,
+   150,
+   140
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 6948.866621783153,
+  "print_size": [
+   25.9,
+   25.9,
+   14.0
+  ],
+  "orient": "front_down"
+ },
+ "xkc_cup": {
+  "kind": "printed",
+  "color": [
+   60,
+   62,
+   66
+  ],
+  "qty": 1,
+  "note": "spring cup for the water sensor",
+  "volume": 2284.0621745156036,
+  "print_size": [
+   32.0,
+   32.0,
+   18.2
+  ],
+  "orient": "front_down"
+ },
+ "oled_clamp": {
+  "kind": "printed",
+  "color": [
+   60,
+   62,
+   66
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 407.37599999999986,
+  "print_size": [
+   10.0,
+   54.7,
+   2.4
+  ],
+  "orient": "front_down"
+ },
+ "tank": {
+  "kind": "bought",
+  "color": [
+   200,
+   222,
+   235
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 201435.14594931778
+ },
+ "tray_lid": {
+  "kind": "bought",
+  "color": [
+   110,
+   160,
+   120
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 84059.66181868613
+ },
+ "wick": {
+  "kind": "bought",
+  "color": [
+   245,
+   240,
+   215
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 1995480.866313696
+ },
+ "drip_ring": {
+  "kind": "bought",
+  "color": [
+   90,
+   140,
+   200
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 16554.236646313766
+ },
+ "feed_tube": {
+  "kind": "bought",
+  "color": [
+   90,
+   140,
+   200
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 8879.179119896362
+ },
+ "pump": {
+  "kind": "bought",
+  "color": [
+   40,
+   40,
+   44
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 84509.31262919989
+ },
+ "pump_bundle": {
+  "kind": "bought",
+  "color": [
+   150,
+   190,
+   230
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 35677.54489224165
+ },
+ "drain_tube": {
+  "kind": "bought",
+  "color": [
+   150,
+   190,
+   230
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 11429.144325578221
+ },
+ "uv_module": {
+  "kind": "bought",
+  "color": [
+   190,
+   190,
+   200
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 75093.31014080747
+ },
+ "fan": {
+  "kind": "bought",
+  "color": [
+   110,
+   80,
+   60
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 130972.53688953911
+ },
+ "oled": {
+  "kind": "bought",
+  "color": [
+   25,
+   25,
+   30
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 7877.75
+ },
+ "encoder": {
+  "kind": "bought",
+  "color": [
+   150,
+   150,
+   155
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 2323.754454692866
+ },
+ "veml7700": {
+  "kind": "bought",
+  "color": [
+   30,
+   60,
+   140
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 1095.5999999999997
+ },
+ "esp32": {
+  "kind": "bought",
+  "color": [
+   30,
+   30,
+   35
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 19974.360000000004
+ },
+ "d4184x3": {
+  "kind": "bought",
+  "color": [
+   20,
+   80,
+   160
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 23519.999999999993
+ },
+ "mini360": {
+  "kind": "bought",
+  "color": [
+   20,
+   80,
+   160
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 710.5999999999992
+ },
+ "dc_jack": {
+  "kind": "bought",
+  "color": [
+   60,
+   60,
+   60
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 1852.6267248438437
+ },
+ "xkc": {
+  "kind": "bought",
+  "color": [
+   40,
+   40,
+   40
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 10400.655247323832
+ },
+ "sht40_hub": {
+  "kind": "bought",
+  "color": [
+   30,
+   60,
+   140
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 2154.2400000000016
+ },
+ "reed": {
+  "kind": "bought",
+  "color": [
+   200,
+   200,
+   120
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 54.583199999999486
+ },
+ "magnets": {
+  "kind": "bought",
+  "color": [
+   150,
+   150,
+   160
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 333.7383539249427
+ },
+ "feet": {
+  "kind": "bought",
+  "color": [
+   40,
+   40,
+   40
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 1341.717929811466
+ },
+ "hyg_front": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 3,
+  "note": "hygrostat shell",
+  "volume": 36433.20434800203,
+  "print_size": [
+   72.0,
+   72.0,
+   30.6
+  ],
+  "orient": "face_frame"
+ },
+ "hyg_back": {
+  "kind": "printed",
+  "color": [
+   232,
+   230,
+   224
+  ],
+  "qty": 3,
+  "note": "",
+  "volume": 7807.199971161363,
+  "print_size": [
+   72.0,
+   72.0,
+   2.4
+  ],
+  "orient": "face_frame"
+ },
+ "hyg_door": {
+  "kind": "printed",
+  "color": [
+   120,
+   150,
+   140
+  ],
+  "qty": 3,
+  "note": "",
+  "volume": 3950.275320307626,
+  "print_size": [
+   60.0,
+   31.5,
+   2.4
+  ],
+  "orient": "face_frame"
+ },
+ "hyg_clips": {
+  "kind": "printed",
+  "color": [
+   60,
+   62,
+   66
+  ],
+  "qty": 3,
+  "note": "2 clips per hygrostat",
+  "volume": 441.48,
+  "print_size": [
+   63.0,
+   31.0,
+   4.0
+  ],
+  "orient": "face_frame"
+ },
+ "h_epd": {
+  "kind": "bought",
+  "color": [
+   240,
+   240,
+   235
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 4729.175999999994
+ },
+ "h_xiao": {
+  "kind": "bought",
+  "color": [
+   30,
+   30,
+   35
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 1308.3000000000006
+ },
+ "h_tps": {
+  "kind": "bought",
+  "color": [
+   20,
+   80,
+   160
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 1200.0
+ },
+ "h_cap": {
+  "kind": "bought",
+  "color": [
+   30,
+   30,
+   90
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 593.3126291998988
+ },
+ "h_holder": {
+  "kind": "bought",
+  "color": [
+   30,
+   30,
+   30
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 3663.000000000009
+ },
+ "h_cells": {
+  "kind": "bought",
+  "color": [
+   200,
+   90,
+   40
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 16488.26138253991
+ },
+ "h_sht40": {
+  "kind": "bought",
+  "color": [
+   30,
+   60,
+   140
+  ],
+  "qty": 1,
+  "note": "",
+  "volume": 718.0799999999996
+ }
+}

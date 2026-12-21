@@ -1,0 +1,6 @@
+manifold3d
+trimesh
+numpy
+networkx
+scipy
+pillow
